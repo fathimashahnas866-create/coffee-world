@@ -1,62 +1,515 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#21160f">
-  <meta name="description" content="Coffee World — freshly brewed coffee and delicious treats in Soorangal, Kinniya.">
-  <title>Coffee World | A little joy in every cup</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
-</head>
-<body>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="Coffee World home"><span class="brand-mark" aria-hidden="true">☕</span><span>coffee<span class="brand-light">world</span></span></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span></span><span></span><span></span></button>
-    <nav id="main-nav" class="nav-links" aria-label="Main navigation">
-      <a class="active" href="#home">Home</a><a href="#about">Our story</a><a href="#menu">Menu</a><a href="#contact">Contact</a>
-      <a class="nav-order" href="https://wa.me/94751812320" target="_blank" rel="noreferrer">Order on WhatsApp <span aria-hidden="true">↗</span></a>
-    </nav>
-  </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f3ed" />
+    <meta
+      name="description"
+      content="Discover thoughtfully sourced coffee, slow mornings and warm hospitality at Coffee World."
+    />
+    <title>Coffee World — Made for the Moment</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      A little more joy in every cup <span>✳</span> Open daily, 7:00 am – 8:00
+      pm
+    </div>
+    <header class="site-header" id="top">
+      <a class="brand" href="#home" aria-label="Coffee World home"
+        ><span class="brand-mark">cw</span
+        ><span class="brand-name">COFFEE<span>WORLD</span></span></a
+      >
+      <button
+        class="menu-toggle"
+        aria-label="Open navigation"
+        aria-expanded="false"
+      >
+        <span></span><span></span>
+      </button>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#about">About us</a
+        ><a href="#menu">Our menu</a><a href="#gallery">Gallery</a
+        ><a href="#contact">Contact</a>
+      </nav>
+      <button class="cart-trigger" aria-label="Open shopping bag">
+        Bag <span class="cart-count">0</span
+        ><span class="bag-icon" aria-hidden="true">↗</span>
+      </button>
+    </header>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow"><span></span> GOOD COFFEE, GOOD MOOD</p>
-        <h1>Your daily<br>cup of <em>happy.</em></h1>
-        <p class="hero-description">Slow down, take a sip, and make yourself at home. Your favourite coffee and little treats are waiting for you.</p>
-        <div class="hero-actions"><a class="button button-primary" href="#menu">Explore our menu <span aria-hidden="true">→</span></a><a class="text-link" href="#about">Get to know us <span aria-hidden="true">↗</span></a></div>
-        <div class="hero-note"><span class="note-icon" aria-hidden="true">✳</span><span>Made with care<br><strong>served with a smile</strong></span></div>
+    <main>
+      <section class="hero" id="home">
+        <img
+          class="hero-image"
+          src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=2200&q=90"
+          alt="Barista pouring fresh coffee in a sunlit cafe"
+        />
+        <div class="hero-shade"></div>
+        <div class="hero-content reveal">
+          <p class="eyebrow light">YOUR DAILY RITUAL, REIMAGINED</p>
+          <h1>Good days<br />start <em>here.</em></h1>
+          <p class="hero-copy">
+            Thoughtfully sourced beans. Beautifully made coffee.<br />A little
+            space to make the moment yours.
+          </p>
+          <a class="button button-light" href="#menu"
+            >Find your favourite <span>↗</span></a
+          >
+        </div>
+        <div class="hero-note">
+          <span class="note-line"></span> ROASTED WITH PURPOSE · POURED WITH
+          HEART
+        </div>
+        <a href="#about" class="scroll-cue" aria-label="Scroll to discover"
+          >↓</a
+        >
+      </section>
+
+      <section class="intro section-wrap" id="about">
+        <div class="intro-kicker reveal">
+          <span class="section-number">01 / OUR STORY</span
+          ><span class="tiny-sun">✳</span>
+        </div>
+        <div class="intro-copy reveal">
+          <h2>A world of coffee.<br /><em>One cup at a time.</em></h2>
+          <div>
+            <p>
+              Some things are worth slowing down for. At Coffee World, we
+              believe a really good cup can turn an ordinary day into something
+              worth remembering.
+            </p>
+            <p>
+              We work with passionate growers, roast in small batches, and make
+              every drink with the kind of care you can taste. Come as you are.
+              Stay a little longer.
+            </p>
+            <a class="text-link" href="#contact"
+              >A little more about us <span>↗</span></a
+            >
+          </div>
+        </div>
+        <div class="intro-photo reveal">
+          <img
+            src="https://images.unsplash.com/photo-1493857671505-72967e2e2760?auto=format&fit=crop&w=1500&q=85"
+            alt="Warm, welcoming Coffee World cafe interior with natural light"
+          /><span class="photo-stamp">GOOD COFFEE<br />GOOD COMPANY</span>
+        </div>
+        <div class="intro-caption">
+          A PLACE TO PAUSE, CONNECT, AND ENJOY THE LITTLE THINGS.
+        </div>
+      </section>
+
+      <section class="menu-section" id="menu">
+        <div class="section-wrap menu-inner">
+          <div class="menu-heading reveal">
+            <div>
+              <span class="section-number">02 / ON THE MENU</span>
+              <h2>Made with care.<br /><em>Made for you.</em></h2>
+            </div>
+            <p>
+              From first sip to last drop, find a new favourite<br />or come
+              back to the one you love.
+            </p>
+          </div>
+          <div class="menu-grid">
+            <article class="menu-card reveal">
+              <div class="product-image">
+                <img
+                  src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=900&q=85"
+                  alt="Velvety cappuccino topped with delicate latte art"
+                /><span class="product-tag">HOUSE FAVOURITE</span
+                ><button
+                  class="add-cart"
+                  data-name="Velvet Cappuccino"
+                  data-price="5.50"
+                  aria-label="Add Velvet Cappuccino to bag"
+                >
+                  +
+                </button>
+              </div>
+              <div class="product-details">
+                <div>
+                  <h3>Velvet Cappuccino</h3>
+                  <p>Double espresso · silky steamed milk</p>
+                </div>
+                <span class="price">$5.50</span>
+              </div>
+            </article>
+            <article class="menu-card reveal">
+              <div class="product-image">
+                <img
+                  src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=85"
+                  alt="Creamy latte in a handmade ceramic cup"
+                /><button
+                  class="add-cart"
+                  data-name="Golden Hour Latte"
+                  data-price="5.75"
+                  aria-label="Add Golden Hour Latte to bag"
+                >
+                  +
+                </button>
+              </div>
+              <div class="product-details">
+                <div>
+                  <h3>Golden Hour Latte</h3>
+                  <p>Our signature espresso · velvety milk</p>
+                </div>
+                <span class="price">$5.75</span>
+              </div>
+            </article>
+            <article class="menu-card reveal">
+              <div class="product-image">
+                <img
+                  src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?auto=format&fit=crop&w=900&q=85"
+                  alt="Rich espresso poured into a small white coffee cup"
+                /><button
+                  class="add-cart"
+                  data-name="Little Black No. 1"
+                  data-price="3.75"
+                  aria-label="Add Little Black No. 1 to bag"
+                >
+                  +
+                </button>
+              </div>
+              <div class="product-details">
+                <div>
+                  <h3>Little Black No. 1</h3>
+                  <p>Rich, balanced · notes of dark chocolate</p>
+                </div>
+                <span class="price">$3.75</span>
+              </div>
+            </article>
+            <article class="menu-card reveal">
+              <div class="product-image">
+                <img
+                  src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=900&q=85"
+                  alt="Refreshing iced coffee served over ice"
+                /><span class="product-tag cool-tag">COLD & LOVELY</span
+                ><button
+                  class="add-cart"
+                  data-name="Slow Summer Cold Brew"
+                  data-price="5.25"
+                  aria-label="Add Slow Summer Cold Brew to bag"
+                >
+                  +
+                </button>
+              </div>
+              <div class="product-details">
+                <div>
+                  <h3>Slow Summer Cold Brew</h3>
+                  <p>18-hour steep · smooth & refreshing</p>
+                </div>
+                <span class="price">$5.25</span>
+              </div>
+            </article>
+          </div>
+          <a class="text-link menu-more" href="#contact"
+            >Ask us about the full menu <span>↗</span></a
+          >
+        </div>
+      </section>
+
+      <section class="bestseller section-wrap">
+        <div class="best-photo reveal">
+          <img
+            src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1300&q=85"
+            alt="Barista's freshly made latte with artistic foam design"
+          /><span class="best-photo-label">A LITTLE MOMENT OF MAGIC</span>
+        </div>
+        <div class="best-copy reveal">
+          <span class="section-number">03 / THE ONE EVERYONE LOVES</span>
+          <div class="best-star">✳ <span>NO. 01 BEST SELLER</span></div>
+          <h2>The Cloud<br /><em>Nine Latte</em></h2>
+          <p>
+            Our much-loved double shot, wrapped in a cloud of the silkiest
+            steamed milk. The kind of latte that makes you forget to check your
+            phone.
+          </p>
+          <div class="best-meta">
+            <span>HOT OR ICED</span><span>OAT MILK FRIENDLY</span
+            ><span>$5.75</span>
+          </div>
+          <button
+            class="button button-dark best-add"
+            data-name="Cloud Nine Latte"
+            data-price="5.75"
+          >
+            Make it yours <span>↗</span></button
+          ><span class="best-note">Made fresh. Just for you.</span>
+        </div>
+      </section>
+
+      <section class="values-section">
+        <div class="section-wrap values-inner">
+          <div class="values-heading reveal">
+            <span class="section-number">04 / OUR LITTLE PROMISE</span>
+            <h2>Good coffee comes<br /><em>from good things.</em></h2>
+          </div>
+          <div class="values-grid">
+            <article class="value-card reveal">
+              <span class="value-number">01</span>
+              <div class="value-icon">✳</div>
+              <h3>Fresh, always</h3>
+              <p>
+                Roasted in small batches, delivered at their best, and brewed
+                fresh when you order.
+              </p>
+            </article>
+            <article class="value-card reveal">
+              <span class="value-number">02</span>
+              <div class="value-icon bean-icon">◉</div>
+              <h3>Beans with a story</h3>
+              <p>
+                Thoughtful partnerships with the growers behind every beautiful,
+                balanced cup.
+              </p>
+            </article>
+            <article class="value-card reveal">
+              <span class="value-number">03</span>
+              <div class="value-icon service-icon">♡</div>
+              <h3>People make it special</h3>
+              <p>
+                A familiar face, a warm welcome, and a little extra care in
+                every single pour.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery-section section-wrap" id="gallery">
+        <div class="gallery-heading reveal">
+          <div>
+            <span class="section-number">05 / AROUND THE WORLD</span>
+            <h2>Little moments<br /><em>at Coffee World.</em></h2>
+          </div>
+          <a
+            class="text-link"
+            href="https://www.instagram.com/"
+            target="_blank"
+            rel="noopener"
+            >Follow along on Instagram ↗</a
+          >
+        </div>
+        <div class="gallery-grid">
+          <img
+            class="gallery-tall reveal"
+            src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=85"
+            alt="Coffee and a quiet moment at the cafe"
+          /><img
+            class="reveal"
+            src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=85"
+            alt="Cosy cafe interior with warm wood and gentle light"
+          /><img
+            class="reveal"
+            src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=800&q=85"
+            alt="Coffee shop counter ready to welcome guests"
+          /><img
+            class="reveal"
+            src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=800&q=85"
+            alt="Freshly brewed coffee in a ceramic mug"
+          /><img
+            class="reveal"
+            src="https://images.unsplash.com/photo-1497515114629-f71d768fd07c?auto=format&fit=crop&w=800&q=85"
+            alt="A peaceful table set for coffee and conversation"
+          />
+        </div>
+      </section>
+
+      <section class="reviews-section">
+        <div class="section-wrap reviews-inner">
+          <div class="reviews-heading reveal">
+            <span class="section-number">06 / KIND WORDS, WARM CUPS</span>
+            <h2>Good coffee.<br /><em>Better company.</em></h2>
+            <div class="review-controls">
+              <button class="review-arrow prev" aria-label="Previous review">
+                ←</button
+              ><button class="review-arrow next" aria-label="Next review">
+                →
+              </button>
+            </div>
+          </div>
+          <div class="review-window reveal">
+            <div class="review-track">
+              <article class="review-card">
+                <div class="stars">★★★★★</div>
+                <blockquote>
+                  “The kind of place that remembers your order and somehow makes
+                  your whole morning better.”
+                </blockquote>
+                <div class="review-author">
+                  <span class="avatar">M</span
+                  ><span
+                    ><b>Maya R.</b><small>Neighbour since 2022</small></span
+                  >
+                </div>
+              </article>
+              <article class="review-card">
+                <div class="stars">★★★★★</div>
+                <blockquote>
+                  “A little neighbourhood gem. The Cloud Nine is genuinely one
+                  of the best lattes I’ve had.”
+                </blockquote>
+                <div class="review-author">
+                  <span class="avatar avatar-two">J</span
+                  ><span><b>James T.</b><small>Regular since 2021</small></span>
+                </div>
+              </article>
+              <article class="review-card">
+                <div class="stars">★★★★★</div>
+                <blockquote>
+                  “Wonderful coffee, thoughtful people and the loveliest space
+                  to spend a slow afternoon.”
+                </blockquote>
+                <div class="review-author">
+                  <span class="avatar avatar-three">A</span
+                  ><span
+                    ><b>Amelia K.</b><small>Neighbour since 2023</small></span
+                  >
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section section-wrap" id="contact">
+        <div class="contact-left reveal">
+          <span class="section-number">07 / COME ON IN</span>
+          <h2>Your table<br />is <em>waiting.</em></h2>
+          <p>
+            A good cup is even better when shared. Drop by for a little
+            pick-me-up or make yourself at home for a while.
+          </p>
+          <div class="contact-info">
+            <div>
+              <span>FIND US</span>
+              <p>vilveli, Kinniya <br />Sri Lanka</p>
+            </div>
+            <div>
+              <span>SAY HELLO</span>
+              <p>
+                <a href="https://wa.me/94751812320" target="_blank" rel="noopener">WhatsApp: 075 181 2320 ↗</a><br /><a
+                  href="mailto:fathimashahnas866@gmail.com"
+                  >fathimashahnas866@gmail.com</a
+                >
+              </p>
+            </div>
+            <div>
+              <span>WE’RE HERE</span>
+              <p>Every day<br />7:00 am — 8:00 pm</p>
+            </div>
+          </div>
+          <div class="location-map">
+            <iframe
+              title="Map showing Coffee World in Vilveli, Kinniya, Sri Lanka"
+              src="https://maps.google.com/maps?q=Vilveli%2C%20Kinniya%2C%20Sri%20Lanka&t=&z=14&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Vilveli%2C+Kinniya%2C+Sri+Lanka" target="_blank" rel="noopener">Open location in Google Maps ↗</a>
+          </div>
+        </div>
+        <form class="contact-form reveal">
+          <span class="form-kicker">A NOTE FROM YOU</span>
+          <h3>Let’s keep in touch.</h3>
+          <label for="name">Your name</label
+          ><input
+            id="name"
+            name="name"
+            placeholder="How should we call you?"
+            required
+          /><label for="email">Email address</label
+          ><input
+            id="email"
+            name="email"
+            type="email"
+            placeholder="you@example.com"
+            required
+          /><label for="message">What’s on your mind?</label
+          ><textarea
+            id="message"
+            name="message"
+            rows="3"
+            placeholder="A question, a kind word, or just a hello..."
+            required
+          ></textarea
+          ><button class="button button-dark" type="submit">
+            Send your note <span>↗</span>
+          </button>
+          <p class="form-status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer-main">
+        <a class="brand footer-brand" href="#home"
+          ><span class="brand-mark">cw</span
+          ><span class="brand-name">COFFEE<span>WORLD</span></span></a
+        >
+        <p>Make room for a little good.</p>
+        <div class="social-links">
+          <a
+            href="https://www.instagram.com/"
+            aria-label="Instagram"
+            target="_blank"
+            rel="noopener"
+            >ig</a
+          ><a
+            href="https://www.facebook.com/"
+            aria-label="Facebook"
+            target="_blank"
+            rel="noopener"
+            >fb</a
+          ><a
+            href="https://www.tiktok.com/"
+            aria-label="TikTok"
+            target="_blank"
+            rel="noopener"
+            >tk</a
+          >
+        </div>
       </div>
-      <div class="hero-art" role="img" aria-label="A warm cup of coffee ready to enjoy">
-        <div class="sun-disc"></div><img class="hero-photo" src="https://images.squarespace-cdn.com/content/v1/644636c0bc1a821d16aa7323/a6adf34b-4bda-4002-b568-a58b75e18f6b/Common%2BGround%2B-%2BMarch%2B23_-72.jpg?format=1000w" alt="Latte and pastries on a colorful café table" fetchpriority="high"><div class="bean bean-one">✦</div><div class="bean bean-two">✧</div>
-        <div class="art-caption"><span>FRESHLY BREWED</span><span class="caption-line"></span><span>JUST FOR YOU</span></div>
-        <div class="floating-seal"><span>take a<br>coffee<br>break</span><b>✳</b></div>
+      <div class="footer-bottom">
+        <span>© Shahnas Developed.</span
+        ><a href="#home">BACK TO THE TOP ↑</a
+        ><span>GOOD THINGS BREW HERE.</span>
       </div>
-      <a class="scroll-cue" href="#about"><span></span>SCROLL TO EXPLORE</a>
-    </section>
-
-    <section class="intro section-pad" id="about">
-      <div class="intro-kicker"><span class="eyebrow">A PLACE TO PAUSE</span><span class="tiny-rule"></span></div>
-      <div class="intro-content"><h2>More than coffee.<br><em>A little moment for you.</em></h2><div><p>At Coffee World, every cup is an invitation to slow down. Come by for a comforting brew, a friendly face, and a cosy moment in your day.</p><a class="text-link dark-link" href="#contact">Come say hello <span aria-hidden="true">→</span></a></div></div>
-      <div class="values"><div><span>01</span><strong>Freshly made</strong><p>Good things, made fresh and served with care.</p></div><div><span>02</span><strong>Made for sharing</strong><p>Bring a friend, pull up a chair, stay awhile.</p></div><div><span>03</span><strong>Your local stop</strong><p>A warm welcome, right here in Kinniya.</p></div></div>
-    </section>
-
-    <section class="menu-section section-pad" id="menu">
-      <div class="section-heading"><div><p class="eyebrow">SOMETHING FOR EVERY MOOD</p><h2>A good day<br>starts <em>here.</em></h2></div><p>Find your new favourite, or stick with the one you love. There’s always something good brewing.</p></div>
-      <div class="menu-grid">
-        <article class="menu-card card-coffee"><div class="menu-visual coffee-visual"><img class="menu-photo" src="https://pub-ba1a74be17d7442a9f2541946eb9510e.r2.dev/shops/332c9bec-894f-4d11-ac52-22434629657b/2.jpg" alt="Latte and pastry served at a café" loading="lazy"><span class="visual-spark">✦</span></div><div class="menu-card-copy"><span class="card-number">01 / COFFEE</span><h3>Comfort in a cup</h3><p>Rich, smooth, and made just the way you like it.</p><a href="https://wa.me/94751812320" target="_blank" rel="noreferrer" aria-label="Ask about coffee on WhatsApp">Ask us <span>↗</span></a></div></article>
-        <article class="menu-card card-cool"><div class="menu-visual cool-visual"><img class="menu-photo" src="https://coinventmediastorage.blob.core.windows.net/media-storage-container/gphoto_ChIJf9lpUQYHbUcRxIUq30Sftwg_1.jpg" alt="Coffee and pastries with colorful cups" loading="lazy"><span class="visual-spark">✧</span></div><div class="menu-card-copy"><span class="card-number">02 / COOL & REFRESHING</span><h3>A little refresh</h3><p>Something chilled and lovely for a sunny day.</p><a href="https://wa.me/94751812320" target="_blank" rel="noreferrer" aria-label="Ask about cold drinks on WhatsApp">Ask us <span>↗</span></a></div></article>
-        <article class="menu-card card-treat"><div class="menu-visual treat-visual"><img class="menu-photo" src="https://images.squarespace-cdn.com/content/v1/642bec042601af2417999b9d/edc491ae-82bb-4071-b2a9-d04f69f8e85b/BOT-48.jpg" alt="Berry pastry beside a freshly made latte" loading="lazy"><span class="visual-spark">✦</span></div><div class="menu-card-copy"><span class="card-number">03 / LITTLE TREATS</span><h3>Save room for sweet</h3><p>The perfect sidekick to your favourite cup.</p><a href="https://wa.me/94751812320" target="_blank" rel="noreferrer" aria-label="Ask about treats on WhatsApp">Ask us <span>↗</span></a></div></article>
+    </footer>
+    <div class="toast" role="status" aria-live="polite"></div>
+    <div class="drawer-backdrop"></div>
+    <aside class="cart-drawer" aria-label="Shopping bag" aria-hidden="true">
+      <div class="drawer-top">
+        <div>
+          <span class="section-number">YOUR LITTLE ORDER</span>
+          <h2>In the bag<span class="drawer-count">(0)</span></h2>
+        </div>
+        <button class="drawer-close" aria-label="Close bag">×</button>
       </div>
-      <p class="menu-note">For today’s selection and availability, message us on WhatsApp.</p>
-    </section>
-
-    <section class="visit-section" id="contact"><div class="visit-decoration" aria-hidden="true">✳</div><div class="visit-copy"><p class="eyebrow">YOUR TABLE IS WAITING</p><h2>Come for a cup.<br><em>Stay for the feeling.</em></h2><p>We’d love to see you. Drop in, or get in touch and say hello.</p><a class="button button-light" href="https://wa.me/94751812320" target="_blank" rel="noreferrer">Chat with us on WhatsApp <span>↗</span></a></div><div class="visit-details"><div><span class="detail-icon">⌖</span><p>FIND US<strong>Soorangal, Kinniya</strong></p></div><div><span class="detail-icon">✆</span><p>CALL OR WHATSAPP<a href="https://wa.me/94751812320" target="_blank" rel="noreferrer"><strong>075 181 2320</strong></a></p></div><div><span class="detail-icon">✉</span><p>SEND US A NOTE<a href="mailto:fathimashahnas866@gmail.com"><strong>fathimashahnas866@gmail.com</strong></a></p></div></div></section>
-  </main>
-  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">☕</span><span>coffee<span class="brand-light">world</span></span></a><p>A little joy in every cup.</p><span class="footer-credit">Developed by <strong>Shahnas</strong></span><span class="copyright">© <span id="year"></span> Coffee World</span></footer>
-</body>
+      <div class="cart-items">
+        <p class="empty-cart">
+          Your bag is taking a little break.<br />Add a coffee you love to get
+          started.
+        </p>
+      </div>
+      <div class="cart-bottom">
+        <div class="cart-total">
+          <span>Subtotal</span><strong>$0.00</strong>
+        </div>
+        <button class="button button-dark checkout-button">
+          Continue to checkout <span>↗</span></button
+        ><small>We’ll have it freshly made for you.</small>
+      </div>
+    </aside>
+  </body>
 </html>
