@@ -79,10 +79,33 @@ document.querySelector('.review-controls .prev').addEventListener('click', () =>
 document.querySelector('.review-controls .next').addEventListener('click', () => moveReviews(1));
 window.addEventListener('resize', () => { reviewIndex = 0; track.style.transform = ''; });
 
-document.querySelector('.contact-form').addEventListener('submit', event => {
+document.querySelector('.contact-form').addEventListener('submit', async event => {
   event.preventDefault();
-  document.querySelector('.form-status').textContent = 'Thanks for your note. We’ll be in touch soon.';
-  event.currentTarget.reset();
+  const form = event.currentTarget;
+  const status = form.querySelector('.form-status');
+  const submitButton = form.querySelector('[type="submit"]');
+  const originalButtonText = submitButton.innerHTML;
+  submitButton.disabled = true;
+  submitButton.textContent = 'Sending…';
+  status.textContent = '';
+
+  try {
+    const response = await fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      body: new FormData(form),
+    });
+    const result = await response.json();
+    if (!response.ok || !result.success) {
+      throw new Error(result.message || 'Your message could not be sent.');
+    }
+    status.textContent = 'Thanks for your note. We’ll be in touch soon.';
+    form.reset();
+  } catch (error) {
+    status.textContent = error.message || 'Something went wrong. Please try again.';
+  } finally {
+    submitButton.disabled = false;
+    submitButton.innerHTML = originalButtonText;
+  }
 });
 
 document.querySelector('.checkout-button').addEventListener('click', () => {
